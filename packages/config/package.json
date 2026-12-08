@@ -1,0 +1,25 @@
+{
+  "name": "@vedit/config",
+  "version": "1.0.0",
+  "description": "Runtime configuration for the Vedit Engine.",
+  "type": "module",
+  "main": "./dist/runtime-config.js",
+  "types": "./dist/runtime-config.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/runtime-config.d.ts",
+      "import": "./dist/runtime-config.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "check": "tsc --noEmit -p tsconfig.json"
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2"
+  },
+  "devDependencies": {
+    "@types/node": "^25.6.0",
+    "typescript": "^6.0.3"
+  }
+}

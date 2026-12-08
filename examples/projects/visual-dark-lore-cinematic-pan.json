@@ -1,0 +1,25 @@
+{
+  "id": "visual-dark-lore-cinematic-pan",
+  "selectedTargetId": "youtube_horizontal_16_9",
+  "fps": 30,
+  "resolution": { "width": 1920, "height": 1080 },
+  "assets": {
+    "hero": {
+      "type": "image",
+      "source": { "kind": "local", "path": "examples/projects/assets/placeholder.svg" }
+    }
+  },
+  "script": [
+    {
+      "id": "cinematic",
+      "type": "cinematic_image_pan",
+      "duration": 5,
+      "style": "dark_lore",
+      "assetId": "hero",
+      "title": "The Archive Remembers",
+      "subtitle": "Every legend leaves evidence.",
+      "motion": "push_in",
+      "focalPoint": "center"
+    }
+  ]
+}

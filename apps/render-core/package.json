@@ -1,0 +1,43 @@
+{
+  "name": "render-core",
+  "version": "1.0.0",
+  "description": "Headless Remotion render core for the Vedit Engine.",
+  "type": "module",
+  "main": "./dist/renderer.js",
+  "types": "./dist/renderer.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/renderer.d.ts",
+      "import": "./dist/renderer.js"
+    },
+    "./workspace": {
+      "types": "./dist/workspace.d.ts",
+      "import": "./dist/workspace.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "check": "tsc --noEmit -p tsconfig.json",
+    "render": "npm --workspace render-worker run render"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@remotion/bundler": "^4.0.451",
+    "@remotion/renderer": "^4.0.451",
+    "@vedit/compiler": "file:../../packages/compiler",
+    "@vedit/config": "file:../../packages/config",
+    "@vedit/contracts": "file:../../packages/contracts",
+    "@vedit/ffmpeg": "file:../../packages/ffmpeg",
+    "react": "^19.2.5",
+    "react-dom": "^19.2.5",
+    "remotion": "^4.0.451"
+  },
+  "devDependencies": {
+    "@types/node": "^25.6.0",
+    "@types/react": "^19.2.14",
+    "tsx": "^4.21.0",
+    "typescript": "^6.0.3"
+  }
+}

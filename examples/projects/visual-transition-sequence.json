@@ -1,0 +1,33 @@
+{
+  "id": "visual-transition-sequence",
+  "selectedTargetId": "youtube_horizontal_16_9",
+  "fps": 30,
+  "resolution": { "width": 1920, "height": 1080 },
+  "script": [
+    {
+      "id": "one",
+      "type": "impact_text",
+      "duration": 2.5,
+      "style": "dark_lore",
+      "text": "CROSSFADE",
+      "transitionToNext": { "type": "crossfade", "durationSec": 0.6 }
+    },
+    {
+      "id": "two",
+      "type": "stat_bomb",
+      "duration": 3,
+      "style": "sci_fi_holomap",
+      "stat": "02",
+      "label": "resolved scenes",
+      "transitionToNext": { "type": "fade_through_black", "durationSec": 0.5 }
+    },
+    {
+      "id": "three",
+      "type": "chapter_card",
+      "duration": 3,
+      "style": "naval_archive",
+      "chapter": "FINAL",
+      "title": "Visible Transitions"
+    }
+  ]
+}

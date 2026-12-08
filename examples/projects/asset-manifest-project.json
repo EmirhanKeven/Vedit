@@ -1,0 +1,43 @@
+{
+  "id": "asset-manifest-smoke-project",
+  "selectedTargetId": "vertical_short_9_16",
+  "fps": 30,
+  "resolution": { "width": 1080, "height": 1920 },
+  "assets": {
+    "hero-image": {
+      "type": "image",
+      "source": {
+        "kind": "local",
+        "path": "examples/projects/assets/placeholder.svg"
+      }
+    }
+  },
+  "layers": [
+    {
+      "id": "background",
+      "name": "Manifest Background",
+      "type": "image",
+      "assetId": "hero-image",
+      "start": { "type": "absolute", "sec": 0 },
+      "end": { "type": "absolute", "sec": 3 },
+      "effects": [],
+      "zIndex": 0,
+      "fit": "cover"
+    },
+    {
+      "id": "title",
+      "name": "Manifest Title",
+      "type": "text",
+      "content": "Asset Manifest",
+      "fontFamily": "Arial",
+      "fontSize": 88,
+      "color": "#FFFFFF",
+      "textAlign": "center",
+      "position": { "token": "safe.title" },
+      "start": { "type": "absolute", "sec": 0.25 },
+      "end": { "type": "absolute", "sec": 2.75 },
+      "effects": [],
+      "zIndex": 1
+    }
+  ]
+}

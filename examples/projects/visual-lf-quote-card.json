@@ -1,0 +1,19 @@
+{
+  "id": "visual-lf-quote-card",
+  "selectedTargetId": "youtube_horizontal_16_9",
+  "fps": 30,
+  "resolution": { "width": 1920, "height": 1080 },
+  "script": [{
+    "id": "quote",
+    "type": "quote_card",
+    "duration": 18,
+    "style": "minimal_psychology",
+    "pacing": "slow",
+    "durationFit": "strict",
+    "quoteRevealMode": "line_reveal",
+    "quoteRevealSpeed": 1,
+    "quote": "What looks like certainty is often a strategy for surviving uncertainty.",
+    "attribution": "Field Notes",
+    "source": "Observation 12"
+  }]
+}

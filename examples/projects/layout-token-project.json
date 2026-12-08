@@ -1,0 +1,50 @@
+{
+  "id": "layout-token-smoke-project",
+  "selectedTargetId": "vertical_short_9_16",
+  "fps": 30,
+  "resolution": { "width": 1080, "height": 1920 },
+  "beatMap": { "bpm": 120, "beatsSec": [0, 0.5, 1, 1.5, 2, 2.5, 3] },
+  "layers": [
+    {
+      "id": "background",
+      "name": "Background",
+      "type": "image",
+      "assetId": "https://picsum.photos/1080/1920",
+      "start": { "type": "absolute", "sec": 0 },
+      "end": { "type": "absolute", "sec": 3 },
+      "effects": [],
+      "zIndex": 0,
+      "fit": "cover"
+    },
+    {
+      "id": "title",
+      "name": "Safe Title",
+      "type": "text",
+      "content": "Safe Title",
+      "fontFamily": "Arial",
+      "fontSize": 96,
+      "color": "#FFFFFF",
+      "textAlign": "center",
+      "position": { "token": "safe.title" },
+      "start": { "type": "absolute", "sec": 0.25 },
+      "end": { "type": "absolute", "sec": 2 },
+      "effects": [],
+      "zIndex": 1
+    },
+    {
+      "id": "caption",
+      "name": "Safe Caption",
+      "type": "text",
+      "content": "Caption region",
+      "fontFamily": "Arial",
+      "fontSize": 64,
+      "color": "#FFFFFF",
+      "textAlign": "center",
+      "position": { "token": "safe.caption", "anchor": "center", "offsetY": 24 },
+      "start": { "type": "absolute", "sec": 1 },
+      "end": { "type": "absolute", "sec": 3 },
+      "effects": [],
+      "zIndex": 1
+    }
+  ]
+}

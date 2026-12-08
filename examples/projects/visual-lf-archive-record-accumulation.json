@@ -1,0 +1,26 @@
+{
+  "id": "visual-lf-archive-record-accumulation",
+  "selectedTargetId": "youtube_horizontal_16_9",
+  "fps": 30,
+  "resolution": { "width": 1920, "height": 1080 },
+  "assets": {
+    "record-a": { "type": "image", "source": { "kind": "local", "path": "examples/projects/assets/placeholder.svg" } },
+    "record-b": { "type": "image", "source": { "kind": "local", "path": "examples/projects/assets/placeholder.svg" } },
+    "record-c": { "type": "image", "source": { "kind": "local", "path": "examples/projects/assets/placeholder.svg" } }
+  },
+  "script": [{
+    "id": "records",
+    "type": "desk_drop",
+    "duration": 17,
+    "style": "naval_archive",
+    "pacing": "slow",
+    "revealMode": "sequential",
+    "durationFit": "strict",
+    "title": "The Record Accumulates",
+    "items": [
+      { "assetId": "record-a", "label": "Dispatch Log" },
+      { "assetId": "record-b", "label": "Damage Report" },
+      { "assetId": "record-c", "label": "Witness Record" }
+    ]
+  }]
+}

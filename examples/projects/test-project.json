@@ -1,0 +1,181 @@
+{
+  "id": "demon-king-lore-final-v3",
+  "fps": 30,
+  "resolution": { "width": 1080, "height": 1920 },
+  "beatMap": { "bpm": 120, "beatsSec": [] },
+  "layers": [
+    {
+      "id": "audio", "name": "Vivid Vice", "type": "audio",
+      "assetId": "C:\\Users\\emirh\\Music\\Music\\A\\Jujutsu KaisenOpening 2 Full『VIVID VICE』by Who-ya Extended(MP3_16.mp3",
+      "start": { "type": "absolute", "sec": 0 }, "end": { "type": "absolute", "sec": 30 }, "volume": 1
+    },
+
+    {
+      "id": "img-1", "name": "Image 1", "type": "image", "assetId": "C:\\Users\\emirh\\Documents\\Projects\\Vedit\\examples\\image1.png",
+      "start": { "type": "absolute", "sec": 0 }, "end": { "type": "absolute", "sec": 3.5 }, "zIndex": 1,
+      "style": { "objectFit": "cover", "filter": "sepia(0.8) saturate(2.5) hue-rotate(-15deg) contrast(1.1) brightness(0.9)" },
+      "effects": [
+        { "id": "z1", "type": "zoom", "start": {"type": "absolute", "sec": 0}, "end": {"type": "absolute", "sec": 3.5}, "from": 1, "to": 1.1 },
+        { "id": "s1", "type": "shake", "start": {"type": "absolute", "sec": 0}, "end": {"type": "absolute", "sec": 3.5}, "amount": 4, "frequency": 0.5 },
+        { "type": "opacity", "start": {"type": "absolute", "sec": 3}, "end": {"type": "absolute", "sec": 3.5}, "from": 1, "to": 0 }
+      ]
+    },
+    {
+      "id": "img-2", "name": "Image 2", "type": "image", "assetId": "C:\\Users\\emirh\\Documents\\Projects\\Vedit\\examples\\image2.png",
+      "start": { "type": "absolute", "sec": 3 }, "end": { "type": "absolute", "sec": 6.5 }, "zIndex": 1,
+      "style": { "objectFit": "cover", "filter": "sepia(0.8) saturate(2.5) hue-rotate(-15deg) contrast(1.1) brightness(0.9)" },
+      "effects": [
+        { "id": "z2", "type": "zoom", "start": {"type": "absolute", "sec": 3}, "end": {"type": "absolute", "sec": 6.5}, "from": 1.1, "to": 1 },
+        { "id": "s2", "type": "shake", "start": {"type": "absolute", "sec": 3}, "end": {"type": "absolute", "sec": 6.5}, "amount": 4, "frequency": 0.5 },
+        { "type": "opacity", "start": {"type": "absolute", "sec": 3}, "end": {"type": "absolute", "sec": 3.5}, "from": 0, "to": 1 },
+        { "type": "opacity", "start": {"type": "absolute", "sec": 6}, "end": {"type": "absolute", "sec": 6.5}, "from": 1, "to": 0 }
+      ]
+    },
+    {
+      "id": "img-3", "name": "Image 3", "type": "image", "assetId": "C:\\Users\\emirh\\Documents\\Projects\\Vedit\\examples\\fangyuan.png",
+      "start": { "type": "absolute", "sec": 6 }, "end": { "type": "absolute", "sec": 9.5 }, "zIndex": 1,
+      "style": { "objectFit": "cover", "filter": "sepia(0.8) saturate(2.5) hue-rotate(-15deg) contrast(1.1) brightness(0.9)" },
+      "effects": [
+        { "id": "z3", "type": "zoom", "start": {"type": "absolute", "sec": 6}, "end": {"type": "absolute", "sec": 9.5}, "from": 1, "to": 1.1 },
+        { "id": "s3", "type": "shake", "start": {"type": "absolute", "sec": 6}, "end": {"type": "absolute", "sec": 9.5}, "amount": 4, "frequency": 0.5 },
+        { "type": "opacity", "start": {"type": "absolute", "sec": 6}, "end": {"type": "absolute", "sec": 6.5}, "from": 0, "to": 1 },
+        { "type": "opacity", "start": {"type": "absolute", "sec": 9}, "end": {"type": "absolute", "sec": 9.5}, "from": 1, "to": 0 }
+      ]
+    },
+    {
+      "id": "img-4", "name": "Image 4", "type": "image", "assetId": "C:\\Users\\emirh\\Documents\\Projects\\Vedit\\examples\\image1.png",
+      "start": { "type": "absolute", "sec": 9 }, "end": { "type": "absolute", "sec": 12.5 }, "zIndex": 1,
+      "style": { "objectFit": "cover", "filter": "sepia(0.8) saturate(2.5) hue-rotate(-15deg) contrast(1.1) brightness(0.9)" },
+      "effects": [
+        { "id": "s4", "type": "shake", "start": {"type": "absolute", "sec": 9}, "end": {"type": "absolute", "sec": 12.5}, "amount": 4, "frequency": 0.5 },
+        { "type": "opacity", "start": {"type": "absolute", "sec": 9}, "end": {"type": "absolute", "sec": 9.5}, "from": 0, "to": 1 },
+        { "type": "opacity", "start": {"type": "absolute", "sec": 12}, "end": {"type": "absolute", "sec": 12.5}, "from": 1, "to": 0 }
+      ]
+    },
+    {
+      "id": "img-5", "name": "Image 5", "type": "image", "assetId": "C:\\Users\\emirh\\Documents\\Projects\\Vedit\\examples\\image2.png",
+      "start": { "type": "absolute", "sec": 12 }, "end": { "type": "absolute", "sec": 15.5 }, "zIndex": 1,
+      "style": { "objectFit": "cover", "filter": "sepia(0.8) saturate(2.5) hue-rotate(-15deg) contrast(1.1) brightness(0.9)" },
+      "effects": [
+        { "id": "s5", "type": "shake", "start": {"type": "absolute", "sec": 12}, "end": {"type": "absolute", "sec": 15.5}, "amount": 4, "frequency": 0.5 },
+        { "type": "opacity", "start": {"type": "absolute", "sec": 12}, "end": {"type": "absolute", "sec": 12.5}, "from": 0, "to": 1 },
+        { "type": "opacity", "start": {"type": "absolute", "sec": 15}, "end": {"type": "absolute", "sec": 15.5}, "from": 1, "to": 0 }
+      ]
+    },
+    {
+      "id": "img-6", "name": "Image 6", "type": "image", "assetId": "C:\\Users\\emirh\\Documents\\Projects\\Vedit\\examples\\fangyuan.png",
+      "start": { "type": "absolute", "sec": 15 }, "end": { "type": "absolute", "sec": 18.5 }, "zIndex": 1,
+      "style": { "objectFit": "cover", "filter": "sepia(0.8) saturate(2.5) hue-rotate(-15deg) contrast(1.1) brightness(0.9)" },
+      "effects": [
+        { "id": "s6", "type": "shake", "start": {"type": "absolute", "sec": 15}, "end": {"type": "absolute", "sec": 18.5}, "amount": 4, "frequency": 0.5 },
+        { "type": "opacity", "start": {"type": "absolute", "sec": 15}, "end": {"type": "absolute", "sec": 15.5}, "from": 0, "to": 1 },
+        { "type": "opacity", "start": {"type": "absolute", "sec": 18}, "end": {"type": "absolute", "sec": 18.5}, "from": 1, "to": 0 }
+      ]
+    },
+    {
+      "id": "img-7", "name": "Image 7", "type": "image", "assetId": "C:\\Users\\emirh\\Documents\\Projects\\Vedit\\examples\\image1.png",
+      "start": { "type": "absolute", "sec": 18 }, "end": { "type": "absolute", "sec": 22 }, "zIndex": 1,
+      "style": { "objectFit": "cover", "filter": "sepia(0.8) saturate(2.5) hue-rotate(-15deg) contrast(1.1) brightness(0.9)" },
+      "effects": [
+        { "id": "s7", "type": "shake", "start": {"type": "absolute", "sec": 18}, "end": {"type": "absolute", "sec": 22}, "amount": 4, "frequency": 0.5 },
+        { "type": "opacity", "start": {"type": "absolute", "sec": 18}, "end": {"type": "absolute", "sec": 18.5}, "from": 0, "to": 1 }
+      ]
+    },
+
+    {
+      "id": "txt-1", "name": "Text 1", "type": "text", "content": "Although I haven’t seen his splendor in battle,\nthrough these several days of contact, I am certain his reputation is not false.",
+      "fontFamily": "Serif", "fontSize": 45, "color": "#ffffff", "position": { "x": 0, "y": 850 }, "zIndex": 5,
+      "style": { "textAlign": "center", "width": "100%", "padding": "0 50px", "textShadow": "0px 0px 15px rgba(255, 255, 255, 0.9), 0px 0px 30px rgba(255, 255, 255, 0.6)" },
+      "start": { "type": "absolute", "sec": 0 }, "end": { "type": "absolute", "sec": 4 },
+      "effects": [ { "type": "opacity", "from": 0, "to": 1, "start": {"type": "absolute", "sec": 0}, "end": {"type": "absolute", "sec": 0.5} }, { "type": "opacity", "from": 1, "to": 0, "start": {"type": "absolute", "sec": 3.5}, "end": {"type": "absolute", "sec": 4} } ]
+    },
+    {
+      "id": "txt-2", "name": "Text 2", "type": "text", "content": "Fang Yuan is a legend of this generation, his elegant demeanor and grand ambition fill people with admiration.",
+      "fontFamily": "Serif", "fontSize": 45, "color": "#ffffff", "position": { "x": 0, "y": 850 }, "zIndex": 5,
+      "style": { "textAlign": "center", "width": "100%", "padding": "0 50px", "textShadow": "0px 0px 15px rgba(255, 255, 255, 0.9)" },
+      "start": { "type": "absolute", "sec": 4 }, "end": { "type": "absolute", "sec": 8 },
+      "effects": [ { "type": "opacity", "from": 0, "to": 1, "start": {"type": "absolute", "sec": 4}, "end": {"type": "absolute", "sec": 4.5} }, { "type": "opacity", "from": 1, "to": 0, "start": {"type": "absolute", "sec": 7.5}, "end": {"type": "absolute", "sec": 8} } ]
+    },
+    {
+      "id": "txt-3", "name": "Text 3", "type": "text", "content": "He… is a man who is going against heaven.",
+      "fontFamily": "Serif", "fontSize": 45, "color": "#ffffff", "position": { "x": 0, "y": 900 }, "zIndex": 5,
+      "style": { "textAlign": "center", "width": "100%", "padding": "0 50px", "textShadow": "0px 0px 15px rgba(255, 255, 255, 0.9)" },
+      "start": { "type": "absolute", "sec": 8 }, "end": { "type": "absolute", "sec": 11 },
+      "effects": [ { "type": "opacity", "from": 0, "to": 1, "start": {"type": "absolute", "sec": 8}, "end": {"type": "absolute", "sec": 8.5} }, { "type": "opacity", "from": 1, "to": 0, "start": {"type": "absolute", "sec": 10.5}, "end": {"type": "absolute", "sec": 11} } ]
+    },
+    {
+      "id": "txt-4", "name": "Text 4", "type": "text", "content": "Just based on this, we will not be able to compare to him.",
+      "fontFamily": "Serif", "fontSize": 45, "color": "#ffffff", "position": { "x": 0, "y": 900 }, "zIndex": 5,
+      "style": { "textAlign": "center", "width": "100%", "padding": "0 50px", "textShadow": "0px 0px 15px rgba(255, 255, 255, 0.9)" },
+      "start": { "type": "absolute", "sec": 11 }, "end": { "type": "absolute", "sec": 14 },
+      "effects": [ { "type": "opacity", "from": 0, "to": 1, "start": {"type": "absolute", "sec": 11}, "end": {"type": "absolute", "sec": 11.5} }, { "type": "opacity", "from": 1, "to": 0, "start": {"type": "absolute", "sec": 13.5}, "end": {"type": "absolute", "sec": 14} } ]
+    },
+    {
+      "id": "txt-5", "name": "Text 5", "type": "text", "content": "Rank seven Fang Yuan could resist rank eight.\nRank eight Fang Yuan was the king of demonic immortals, shaking the world!",
+      "fontFamily": "Serif", "fontSize": 45, "color": "#ffffff", "position": { "x": 0, "y": 800 }, "zIndex": 5,
+      "style": { "textAlign": "center", "width": "100%", "padding": "0 50px", "textShadow": "0px 0px 15px rgba(255, 255, 255, 0.9)" },
+      "start": { "type": "absolute", "sec": 14 }, "end": { "type": "absolute", "sec": 18 },
+      "effects": [ { "type": "opacity", "from": 0, "to": 1, "start": {"type": "absolute", "sec": 14}, "end": {"type": "absolute", "sec": 14.5} }, { "type": "opacity", "from": 1, "to": 0, "start": {"type": "absolute", "sec": 17.5}, "end": {"type": "absolute", "sec": 18} } ]
+    },
+    {
+      "id": "txt-6", "name": "Text 6", "type": "text", "content": "He had grown like a shooting star, the speed was simply unthinkable.",
+      "fontFamily": "Serif", "fontSize": 45, "color": "#ffffff", "position": { "x": 0, "y": 850 }, "zIndex": 5,
+      "style": { "textAlign": "center", "width": "100%", "padding": "0 50px", "textShadow": "0px 0px 15px rgba(255, 255, 255, 0.9)" },
+      "start": { "type": "absolute", "sec": 18 }, "end": { "type": "absolute", "sec": 21 },
+      "effects": [ { "type": "opacity", "from": 0, "to": 1, "start": {"type": "absolute", "sec": 18}, "end": {"type": "absolute", "sec": 18.5} }, { "type": "opacity", "from": 1, "to": 0, "start": {"type": "absolute", "sec": 20.5}, "end": {"type": "absolute", "sec": 21} } ]
+    },
+    {
+      "id": "txt-7", "name": "Text 7", "type": "text", "content": "This meteor was currently like the blazing sun...",
+      "fontFamily": "Serif", "fontSize": 45, "color": "#ffffff", "position": { "x": 0, "y": 900 }, "zIndex": 5,
+      "style": { "textAlign": "center", "width": "100%", "padding": "0 50px", "textShadow": "0px 0px 15px rgba(255, 255, 255, 0.9)" },
+      "start": { "type": "absolute", "sec": 21 }, "end": { "type": "absolute", "sec": 24 },
+      "effects": [ { "type": "opacity", "from": 0, "to": 1, "start": {"type": "absolute", "sec": 21}, "end": {"type": "absolute", "sec": 21.5} }, { "type": "opacity", "from": 1, "to": 0, "start": {"type": "absolute", "sec": 23.5}, "end": {"type": "absolute", "sec": 24} } ]
+    },
+    {
+      "id": "txt-8", "name": "Text 8", "type": "text", "content": "he was bright and dazzling, countless people could not even look up at him.",
+      "fontFamily": "Serif", "fontSize": 45, "color": "#ffffff", "position": { "x": 0, "y": 850 }, "zIndex": 5,
+      "style": { "textAlign": "center", "width": "100%", "padding": "0 50px", "textShadow": "0px 0px 15px rgba(255, 255, 255, 0.9)" },
+      "start": { "type": "absolute", "sec": 24 }, "end": { "type": "absolute", "sec": 27 },
+      "effects": [ { "type": "opacity", "from": 0, "to": 1, "start": {"type": "absolute", "sec": 24}, "end": {"type": "absolute", "sec": 24.5} }, { "type": "opacity", "from": 1, "to": 0, "start": {"type": "absolute", "sec": 26.5}, "end": {"type": "absolute", "sec": 27} } ]
+    },
+
+    {
+      "id": "txt-9-drop", "name": "Drop Text", "type": "text", "content": "DEMON KING FANG YUAN!",
+      "fontFamily": "Serif", "fontSize": 80, "color": "#ffffff", "position": { "x": 0, "y": 900 }, "zIndex": 10,
+      "style": { "textAlign": "center", "width": "100%", "textShadow": "0px 0px 30px #ffaa00, 0px 0px 50px #ffaa00" },
+      "start": { "type": "absolute", "sec": 27 }, "end": { "type": "absolute", "sec": 29 },
+      "effects": [
+        { "id": "zdrop", "type": "zoom", "start": { "type": "absolute", "sec": 27 }, "end": { "type": "absolute", "sec": 27.5 }, "from": 0.2, "to": 1.2, "easing": "easeOut" },
+        { "type": "opacity", "start": { "type": "absolute", "sec": 28.5 }, "end": { "type": "absolute", "sec": 29 }, "from": 1, "to": 0 }
+      ]
+    },
+
+    {
+      "id": "dash-1", "name": "Dash 1", "type": "image", "assetId": "C:\\Users\\emirh\\Documents\\Projects\\Vedit\\examples\\venerables.jpg",
+      "start": { "type": "absolute", "sec": 27 }, "end": { "type": "absolute", "sec": 28 }, "zIndex": 2,
+      "style": { "objectFit": "pan-horizontal", "filter": "sepia(0.8) saturate(2.5) hue-rotate(-15deg)" },
+      "effects": [
+        { "type": "pan", "start": { "type": "absolute", "sec": 27 }, "end": { "type": "absolute", "sec": 28 }, "startX": 60, "endX": 20 },
+        { "id": "sd1", "type": "shake", "start": { "type": "absolute", "sec": 27 }, "end": { "type": "absolute", "sec": 28 }, "amount": 8, "frequency": 1 }
+      ]
+    },
+    {
+      "id": "dash-2", "name": "Dash 2", "type": "image", "assetId": "C:\\Users\\emirh\\Documents\\Projects\\Vedit\\examples\\venerables.jpg",
+      "start": { "type": "absolute", "sec": 28 }, "end": { "type": "absolute", "sec": 29 }, "zIndex": 2,
+      "style": { "objectFit": "pan-horizontal", "filter": "sepia(0.8) saturate(2.5) hue-rotate(-15deg)" },
+      "effects": [
+        { "type": "pan", "start": { "type": "absolute", "sec": 28 }, "end": { "type": "absolute", "sec": 29 }, "startX": 0, "endX": -40 },
+        { "id": "sd2", "type": "shake", "start": { "type": "absolute", "sec": 28 }, "end": { "type": "absolute", "sec": 29 }, "amount": 8, "frequency": 1 }
+      ]
+    },
+    {
+      "id": "dash-3", "name": "Dash 3", "type": "image", "assetId": "C:\\Users\\emirh\\Documents\\Projects\\Vedit\\examples\\venerables.jpg",
+      "start": { "type": "absolute", "sec": 29 }, "end": { "type": "absolute", "sec": 30 }, "zIndex": 2,
+      "style": { "objectFit": "pan-horizontal", "filter": "sepia(0.8) saturate(2.5) hue-rotate(-15deg)" },
+      "effects": [
+        { "type": "pan", "start": { "type": "absolute", "sec": 29 }, "end": { "type": "absolute", "sec": 30 }, "startX": -60, "endX": -90 },
+        { "id": "sd3", "type": "shake", "start": { "type": "absolute", "sec": 29 }, "end": { "type": "absolute", "sec": 30 }, "amount": 8, "frequency": 1 }
+      ]
+    }
+  ]
+}

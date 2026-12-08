@@ -1,0 +1,156 @@
+{
+  "id": "visual-explained-mental-disorders",
+  "fps": 30,
+  "resolution": { "width": 1280, "height": 720 },
+  "target": {
+    "id": "explained-circular-grid-preview",
+    "width": 1280,
+    "height": 720,
+    "fps": 30,
+    "format": "horizontal",
+    "aspectRatio": "16:9",
+    "safeZones": {
+      "action": { "x": 64, "y": 36, "width": 1152, "height": 648 },
+      "title": { "x": 128, "y": 58, "width": 1024, "height": 144 },
+      "caption": { "x": 128, "y": 504, "width": 1024, "height": 144 }
+    }
+  },
+  "assets": {
+    "ocd": {
+      "type": "image",
+      "source": {
+        "kind": "local",
+        "path": "examples/projects/assets/placeholder.svg"
+      }
+    },
+    "bipolar": {
+      "type": "image",
+      "source": {
+        "kind": "local",
+        "path": "examples/projects/assets/placeholder.svg"
+      }
+    },
+    "dissociation": {
+      "type": "image",
+      "source": {
+        "kind": "local",
+        "path": "examples/projects/assets/placeholder.svg"
+      }
+    },
+    "ptsd": {
+      "type": "image",
+      "source": {
+        "kind": "local",
+        "path": "examples/projects/assets/placeholder.svg"
+      }
+    }
+  },
+  "explainedVideo": {
+    "type": "explained_video",
+    "title": "Complex Mental Disorders Explained",
+    "subtitle": "A concise educational overview",
+    "theme": "explained_clean_light",
+    "overviewLayout": "two_row_grid",
+    "overviewItemStyle": "circle_portrait_label",
+    "overviewVisualShape": "circle",
+    "focusDisplayMode": "badge_top_left",
+    "focusBadgeShape": "circle",
+    "focusBadgeProgress": true,
+    "returnToOverviewBetweenItems": true,
+    "cameraArrivalHoldSec": 0.5,
+    "comparisonBridgeMode": "arrow",
+    "durations": {
+      "introSec": 1.6,
+      "overviewSec": 3.2,
+      "focusTransitionSec": 0.9,
+      "itemFocusSec": 5,
+      "returnSec": 0.9,
+      "slideSec": 1,
+      "finalOverviewSec": 3
+    },
+    "items": [
+      {
+        "id": "ocd",
+        "number": "01",
+        "title": "Obsessive Compulsive Disorder",
+        "summary": "Persistent intrusive thoughts and repetitive behaviors can create a difficult cycle of distress.",
+        "overviewAssetId": "ocd",
+        "accentColor": "#5F8E8B",
+        "overviewCard": {
+          "backgroundColor": "#E8F0EF",
+          "objectPosition": "center center"
+        },
+        "beats": [
+          {
+            "id": "cycle-visual",
+            "type": "subject_reveal",
+            "assetId": "ocd",
+            "label": "Intrusive thought cycle",
+            "region": "canvas_center",
+            "lifetime": "replace",
+            "timing": { "delaySec": 0.05, "enterSec": 0.2, "holdSec": 0.35, "exitSec": 0.1 }
+          },
+          {
+            "id": "cycle-caption",
+            "type": "support_caption",
+            "text": "Thought → distress → ritual → temporary relief",
+            "region": "canvas_bottom",
+            "lifetime": "temporary",
+            "timing": { "delaySec": 0.05, "enterSec": 0.2, "holdSec": 0.35, "exitSec": 0.1 }
+          },
+          {
+            "id": "daily-examples",
+            "type": "image_triplet",
+            "region": "canvas_right",
+            "lifetime": "replace",
+            "timing": { "delaySec": 0.05, "enterSec": 0.2, "holdSec": 0.4, "exitSec": 0.1 },
+            "items": [
+              { "assetId": "ocd", "label": "Checking" },
+              { "assetId": "bipolar", "label": "Ordering" },
+              { "assetId": "dissociation", "label": "Repeating" }
+            ]
+          },
+          {
+            "id": "cycle-takeaway",
+            "type": "takeaway",
+            "text": "The cycle is reinforced by short-term relief.",
+            "region": "canvas_bottom",
+            "lifetime": "temporary",
+            "timing": { "delaySec": 0.05, "enterSec": 0.2, "holdSec": 0.35, "exitSec": 0.1 }
+          },
+          {
+            "id": "cycle-subtitle",
+            "type": "subtitle_line",
+            "text": "The behavior is not simply a preference for neatness.",
+            "lifetime": "temporary",
+            "timing": { "delaySec": 0.05, "enterSec": 0.15, "holdSec": 0.35, "exitSec": 0.1 }
+          }
+        ]
+      },
+      {
+        "id": "bipolar",
+        "number": "02",
+        "title": "Bipolar Disorder",
+        "summary": "Mood episodes can involve substantial shifts in energy, activity, concentration, and daily function.",
+        "overviewAssetId": "bipolar",
+        "accentColor": "#7E6EA8"
+      },
+      {
+        "id": "dissociation",
+        "number": "03",
+        "title": "Dissociative Disorders",
+        "summary": "Disruptions in memory, identity, perception, or awareness can alter a person's sense of continuity.",
+        "overviewAssetId": "dissociation",
+        "accentColor": "#A06F70"
+      },
+      {
+        "id": "ptsd",
+        "number": "04",
+        "title": "Post-Traumatic Stress Disorder",
+        "summary": "Trauma-related symptoms can affect memory, alertness, emotional regulation, and avoidance patterns.",
+        "overviewAssetId": "ptsd",
+        "accentColor": "#607FA3"
+      }
+    ]
+  }
+}

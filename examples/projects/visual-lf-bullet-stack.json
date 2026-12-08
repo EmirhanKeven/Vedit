@@ -1,0 +1,23 @@
+{
+  "id": "visual-lf-bullet-stack",
+  "selectedTargetId": "youtube_horizontal_16_9",
+  "fps": 30,
+  "resolution": { "width": 1920, "height": 1080 },
+  "script": [{
+    "id": "findings",
+    "type": "bullet_stack",
+    "duration": 22,
+    "style": "minimal_psychology",
+    "pacing": "slow",
+    "revealMode": "sequential",
+    "durationFit": "strict",
+    "voiceover": "The pattern becomes visible in five repeated decisions.",
+    "bullets": [
+      "Threat is assumed before evidence appears",
+      "Ambiguity is treated as rejection",
+      "Control replaces direct communication",
+      "Withdrawal confirms the original fear",
+      "The cycle then repeats"
+    ]
+  }]
+}

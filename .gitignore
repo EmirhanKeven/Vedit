@@ -1,0 +1,57 @@
+# dependencies
+node_modules/
+**/node_modules/
+
+# builds
+dist/
+**/dist/
+build/
+coverage/
+
+# env
+.env
+.env.*
+!.env.example
+
+# logs
+*.log
+logs/
+**/*.log
+
+# runtime
+runtime/*
+!runtime/.gitkeep
+workspaces/
+outputs/
+cache/
+tmp/
+temp/
+
+# render artifacts
+*.mp4
+*.mov
+*.webm
+*.mkv
+*.wav
+*.mp3.tmp
+
+# docker runtime data
+.docker/
+docker-data/
+redis-data/
+
+# remotion / tooling cache
+.remotion/
+.cache/
+**/.cache/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Python virtual environment
+.venv/
+__pycache__/
+*.pyc

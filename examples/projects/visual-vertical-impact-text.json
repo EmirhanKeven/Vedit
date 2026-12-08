@@ -1,0 +1,17 @@
+{
+  "id": "visual-vertical-impact-text",
+  "selectedTargetId": "vertical_short_9_16",
+  "fps": 30,
+  "resolution": { "width": 1080, "height": 1920 },
+  "script": [
+    {
+      "id": "impact",
+      "type": "impact_text",
+      "duration": 2.5,
+      "style": "dark_lore",
+      "text": "THE SIGNAL WAS NEVER LOST",
+      "accentPhrase": "NEVER",
+      "backgroundPulse": true
+    }
+  ]
+}

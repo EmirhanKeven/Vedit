@@ -1,0 +1,56 @@
+{
+  "name": "@vedit/compiler",
+  "version": "1.0.0",
+  "description": "Compiler boundary for the Vedit Engine.",
+  "type": "module",
+  "main": "./dist/compile.js",
+  "types": "./dist/compile.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/compile.d.ts",
+      "import": "./dist/compile.js"
+    },
+    "./timing": {
+      "types": "./dist/timing/resolver.d.ts",
+      "import": "./dist/timing/resolver.js"
+    },
+    "./timeline": {
+      "types": "./dist/timeline/index.d.ts",
+      "import": "./dist/timeline/index.js"
+    },
+    "./themes": {
+      "types": "./dist/themes/index.d.ts",
+      "import": "./dist/themes/index.js"
+    },
+    "./typography": {
+      "types": "./dist/typography/index.d.ts",
+      "import": "./dist/typography/index.js"
+    },
+    "./motion": {
+      "types": "./dist/motion/index.d.ts",
+      "import": "./dist/motion/index.js"
+    },
+    "./choreography": {
+      "types": "./dist/choreography/index.d.ts",
+      "import": "./dist/choreography/index.js"
+    },
+    "./explained": {
+      "types": "./dist/explained/index.d.ts",
+      "import": "./dist/explained/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "check": "tsc --noEmit -p tsconfig.json"
+  },
+  "dependencies": {
+    "@vedit/audio": "file:../audio",
+    "@vedit/contracts": "file:../contracts",
+    "uuid": "^14.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.6.0",
+    "@types/uuid": "^10.0.0",
+    "typescript": "^6.0.3"
+  }
+}

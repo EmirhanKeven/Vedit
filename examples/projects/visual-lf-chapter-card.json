@@ -1,0 +1,17 @@
+{
+  "id": "visual-lf-chapter-card",
+  "selectedTargetId": "youtube_horizontal_16_9",
+  "fps": 30,
+  "resolution": { "width": 1920, "height": 1080 },
+  "script": [{
+    "id": "chapter",
+    "type": "chapter_card",
+    "duration": 14,
+    "style": "dark_lore",
+    "pacing": "slow",
+    "durationFit": "strict",
+    "chapter": "CHAPTER 04",
+    "title": "The Evidence Beneath the Myth",
+    "subtitle": "Why the official account no longer holds"
+  }]
+}

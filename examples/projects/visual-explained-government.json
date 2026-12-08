@@ -1,0 +1,118 @@
+{
+  "id": "visual-explained-government",
+  "fps": 30,
+  "resolution": { "width": 1280, "height": 720 },
+  "target": {
+    "id": "explained-horizontal-preview",
+    "width": 1280,
+    "height": 720,
+    "fps": 30,
+    "format": "horizontal",
+    "aspectRatio": "16:9",
+    "safeZones": {
+      "action": { "x": 64, "y": 36, "width": 1152, "height": 648 },
+      "title": { "x": 128, "y": 72, "width": 1024, "height": 144 },
+      "caption": { "x": 128, "y": 504, "width": 1024, "height": 144 }
+    }
+  },
+  "assets": {
+    "monarchy": {
+      "type": "image",
+      "source": {
+        "kind": "local",
+        "path": "examples/projects/assets/placeholder.svg"
+      }
+    },
+    "democracy": {
+      "type": "image",
+      "source": {
+        "kind": "local",
+        "path": "examples/projects/assets/placeholder.svg"
+      }
+    },
+    "autocracy": {
+      "type": "image",
+      "source": {
+        "kind": "local",
+        "path": "examples/projects/assets/placeholder.svg"
+      }
+    }
+  },
+  "explainedVideo": {
+    "type": "explained_video",
+    "title": "Three Government Forms Explained",
+    "subtitle": "How authority is organized and transferred",
+    "theme": "naval_archive",
+    "overviewLayout": "horizontal_strip",
+    "overviewItemStyle": "basic_card",
+    "overviewVisualShape": "square",
+    "focusDisplayMode": "badge_top_left",
+    "focusBadgeShape": "square",
+    "focusBadgeProgress": true,
+    "returnToOverviewBetweenItems": true,
+    "cameraArrivalHoldSec": 0.5,
+    "comparisonBridgeMode": "arrow",
+    "durations": {
+      "introSec": 1.8,
+      "overviewSec": 3.2,
+      "focusTransitionSec": 0.95,
+      "itemFocusSec": 4.2,
+      "returnSec": 0.9,
+      "slideSec": 1,
+      "finalOverviewSec": 3
+    },
+    "items": [
+      {
+        "id": "monarchy",
+        "number": 1,
+        "title": "Monarchy",
+        "summary": "Authority is centered on a sovereign and commonly transferred through hereditary succession.",
+        "overviewAssetId": "monarchy",
+        "accentColor": "#D8C7A1",
+        "beats": [
+          {
+            "id": "crown",
+            "type": "subject_reveal",
+            "assetId": "monarchy",
+            "label": "Sovereign authority",
+            "region": "canvas_center",
+            "lifetime": "accumulate",
+            "timing": { "delaySec": 0.05, "enterSec": 0.2, "holdSec": 0.45, "exitSec": 0.1 }
+          },
+          {
+            "id": "succession",
+            "type": "concept_link",
+            "fromRegion": "anchor_left",
+            "toRegion": "canvas_center",
+            "label": "hereditary succession",
+            "lifetime": "temporary",
+            "timing": { "delaySec": 0.05, "enterSec": 0.2, "holdSec": 0.45, "exitSec": 0.1 }
+          },
+          {
+            "id": "monarchy-point",
+            "type": "takeaway",
+            "text": "Power follows a recognized line of succession.",
+            "lifetime": "temporary",
+            "timing": { "delaySec": 0.05, "enterSec": 0.2, "holdSec": 0.45, "exitSec": 0.1 }
+          }
+        ]
+      },
+      {
+        "id": "democracy",
+        "number": 2,
+        "title": "Democracy",
+        "summary": "Political legitimacy comes from citizens who choose representatives or decide issues directly.",
+        "overviewAssetId": "democracy",
+        "accentColor": "#9FC3D8"
+      },
+      {
+        "id": "autocracy",
+        "number": 3,
+        "title": "Autocracy",
+        "summary": "Decision-making power is concentrated in one ruler or a small governing authority.",
+        "overviewAssetId": "autocracy",
+        "accentColor": "#D69A7A"
+      }
+    ]
+  }
+}

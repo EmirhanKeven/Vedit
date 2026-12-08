@@ -1,0 +1,150 @@
+{
+  "id": "visual-explained-story-canvas",
+  "fps": 30,
+  "resolution": { "width": 1280, "height": 720 },
+  "target": {
+    "id": "explained-story-preview",
+    "width": 1280,
+    "height": 720,
+    "fps": 30,
+    "format": "horizontal",
+    "aspectRatio": "16:9",
+    "safeZones": {
+      "action": { "x": 64, "y": 36, "width": 1152, "height": 648 },
+      "title": { "x": 128, "y": 58, "width": 1024, "height": 144 },
+      "caption": { "x": 128, "y": 504, "width": 1024, "height": 144 }
+    }
+  },
+  "assets": {
+    "anchor": { "type": "image", "source": { "kind": "local", "path": "examples/projects/assets/placeholder.svg" } },
+    "subject": { "type": "image", "source": { "kind": "local", "path": "examples/projects/assets/placeholder.svg" } },
+    "example-a": { "type": "image", "source": { "kind": "local", "path": "examples/projects/assets/placeholder.svg" } },
+    "example-b": { "type": "image", "source": { "kind": "local", "path": "examples/projects/assets/placeholder.svg" } },
+    "example-c": { "type": "image", "source": { "kind": "local", "path": "examples/projects/assets/placeholder.svg" } }
+  },
+  "explainedVideo": {
+    "type": "explained_video",
+    "title": "How Systems Build Meaning",
+    "subtitle": "A story-canvas verification",
+    "theme": "explained_clean_light",
+    "overviewLayout": "horizontal_strip",
+    "overviewItemStyle": "circle_portrait_label",
+    "overviewVisualShape": "circle",
+    "focusDisplayMode": "badge_top_left",
+    "focusBadgeShape": "circle",
+    "focusBadgeProgress": true,
+    "returnToOverviewBetweenItems": true,
+    "cameraArrivalHoldSec": 0.5,
+    "comparisonBridgeMode": "arrow",
+    "durations": {
+      "introSec": 1.6,
+      "overviewSec": 3,
+      "focusTransitionSec": 0.9,
+      "itemFocusSec": 6,
+      "returnSec": 0.9,
+      "slideSec": 1,
+      "finalOverviewSec": 3
+    },
+    "items": [
+      {
+        "id": "visual-language",
+        "number": 1,
+        "title": "Visual Language",
+        "summary": "Symbols become meaningful when narration connects them.",
+        "overviewAssetId": "anchor",
+        "accentColor": "#3568D4",
+        "beats": [
+          {
+            "id": "main-symbol",
+            "type": "subject_reveal",
+            "assetId": "subject",
+            "label": "Core symbol",
+            "region": "canvas_center",
+            "lifetime": "replace",
+            "timing": { "delaySec": 0.05, "enterSec": 0.2, "holdSec": 0.35, "exitSec": 0.1 }
+          },
+          {
+            "id": "meaning-caption",
+            "type": "support_caption",
+            "text": "Context gives the symbol meaning.",
+            "region": "canvas_bottom",
+            "lifetime": "temporary",
+            "timing": { "delaySec": 0.05, "enterSec": 0.2, "holdSec": 0.35, "exitSec": 0.1 }
+          },
+          {
+            "id": "relationship",
+            "type": "concept_link",
+            "fromRegion": "anchor_left",
+            "toRegion": "canvas_center",
+            "label": "narrative link",
+            "lifetime": "temporary",
+            "timing": { "delaySec": 0.05, "enterSec": 0.2, "holdSec": 0.35, "exitSec": 0.1 }
+          },
+          {
+            "id": "small-example",
+            "type": "mini_example",
+            "assetId": "example-a",
+            "label": "One example",
+            "region": "canvas_right",
+            "lifetime": "replace",
+            "timing": { "delaySec": 0.05, "enterSec": 0.2, "holdSec": 0.35, "exitSec": 0.1 }
+          },
+          {
+            "id": "three-uses",
+            "type": "image_triplet",
+            "region": "canvas_right",
+            "lifetime": "replace",
+            "timing": { "delaySec": 0.05, "enterSec": 0.2, "holdSec": 0.35, "exitSec": 0.1 },
+            "items": [
+              { "assetId": "example-a", "label": "Identity" },
+              { "assetId": "example-b", "label": "Direction" },
+              { "assetId": "example-c", "label": "Warning" }
+            ]
+          },
+          {
+            "id": "spoken-line",
+            "type": "subtitle_line",
+            "text": "The voice explains while the symbols support the idea.",
+            "lifetime": "temporary",
+            "timing": { "delaySec": 0.05, "enterSec": 0.15, "holdSec": 0.3, "exitSec": 0.1 }
+          },
+          {
+            "id": "key-point",
+            "type": "takeaway",
+            "text": "Visual meaning comes from relationships, not isolated images.",
+            "region": "canvas_bottom",
+            "lifetime": "temporary",
+            "timing": { "delaySec": 0.05, "enterSec": 0.2, "holdSec": 0.35, "exitSec": 0.1 }
+          }
+        ]
+      },
+      {
+        "id": "comparison",
+        "number": 2,
+        "title": "Comparison",
+        "summary": "Paired visuals make differences legible at a glance.",
+        "overviewAssetId": "example-b",
+        "accentColor": "#B14F62",
+        "beats": [
+          {
+            "id": "paired-meaning",
+            "type": "comparison_pair",
+            "region": "canvas_center",
+            "lifetime": "accumulate",
+            "timing": { "delaySec": 0.1, "enterSec": 0.25, "holdSec": 0.8, "exitSec": 0.15 },
+            "left": { "assetId": "example-a", "label": "Before" },
+            "right": { "assetId": "example-c", "label": "After" }
+          },
+          {
+            "id": "comparison-point",
+            "type": "takeaway",
+            "text": "Contrast makes the change immediately visible.",
+            "region": "canvas_bottom",
+            "lifetime": "temporary",
+            "timing": { "delaySec": 0.15, "enterSec": 0.2, "holdSec": 0.8, "exitSec": 0.2 }
+          }
+        ]
+      }
+    ]
+  }
+}

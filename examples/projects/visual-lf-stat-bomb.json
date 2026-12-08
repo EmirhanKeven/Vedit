@@ -1,0 +1,19 @@
+{
+  "id": "visual-lf-stat-bomb",
+  "selectedTargetId": "youtube_horizontal_16_9",
+  "fps": 30,
+  "resolution": { "width": 1920, "height": 1080 },
+  "script": [{
+    "id": "stat",
+    "type": "stat_bomb",
+    "duration": 14,
+    "style": "naval_archive",
+    "pacing": "slow",
+    "durationFit": "strict",
+    "statRevealStyle": "clean",
+    "choreography": { "enterMotion": "scale_fade_in" },
+    "stat": "72%",
+    "label": "of losses occurred before contact",
+    "supportingText": "The fleet was being defeated by information, not firepower."
+  }]
+}

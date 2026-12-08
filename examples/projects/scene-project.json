@@ -1,0 +1,66 @@
+{
+  "id": "scene-smoke-project",
+  "selectedTargetId": "youtube_horizontal_16_9",
+  "fps": 30,
+  "resolution": { "width": 1080, "height": 1920 },
+  "beatMap": { "bpm": 120, "beatsSec": [0, 0.5, 1, 1.5, 2, 2.5, 3] },
+  "scenes": [
+    {
+      "id": "intro",
+      "title": "Intro",
+      "kind": "intro",
+      "durationSec": 2,
+      "layers": [
+        {
+          "id": "bg",
+          "name": "Intro Background",
+          "type": "image",
+          "assetId": "https://picsum.photos/1920/1080",
+          "start": { "type": "absolute", "sec": 0 },
+          "end": { "type": "absolute", "sec": 2 },
+          "effects": [],
+          "zIndex": 0,
+          "fit": "cover"
+        },
+        {
+          "id": "title",
+          "name": "Intro Title",
+          "type": "text",
+          "content": "Scene Based",
+          "fontFamily": "Arial",
+          "fontSize": 96,
+          "color": "#FFFFFF",
+          "textAlign": "center",
+          "position": { "x": 960, "y": 540 },
+          "start": { "type": "relative", "ref": "bg.start", "offsetSec": 0.25 },
+          "end": { "type": "relative", "ref": "bg.end", "offsetSec": -0.25 },
+          "effects": [],
+          "zIndex": 1
+        }
+      ]
+    },
+    {
+      "id": "body",
+      "title": "Body",
+      "kind": "body",
+      "durationSec": 1,
+      "layers": [
+        {
+          "id": "card",
+          "name": "Body Card",
+          "type": "text",
+          "content": "Horizontal target",
+          "fontFamily": "Arial",
+          "fontSize": 72,
+          "color": "#FFFFFF",
+          "textAlign": "center",
+          "position": { "x": 960, "y": 540 },
+          "start": { "type": "absolute", "sec": 0 },
+          "end": { "type": "absolute", "sec": 1 },
+          "effects": [],
+          "zIndex": 1
+        }
+      ]
+    }
+  ]
+}

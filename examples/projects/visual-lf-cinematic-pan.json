@@ -1,0 +1,28 @@
+{
+  "id": "visual-lf-cinematic-pan",
+  "selectedTargetId": "youtube_horizontal_16_9",
+  "fps": 30,
+  "resolution": { "width": 1920, "height": 1080 },
+  "assets": {
+    "archive": { "type": "image", "source": { "kind": "local", "path": "examples/projects/assets/placeholder.svg" } }
+  },
+  "script": [{
+    "id": "archive-pan",
+    "type": "cinematic_image_pan",
+    "duration": 12,
+    "style": "dark_lore",
+    "pacing": "slow",
+    "durationFit": "strict",
+    "assetId": "archive",
+    "title": "The Record Survived",
+    "subtitle": "But its meaning changed.",
+    "motion": "push_in",
+    "focalPoint": "center",
+    "choreography": {
+      "initialHoldSec": 1.2,
+      "movementDelaySec": 0.5,
+      "movementDurationSec": 6.4,
+      "finalHoldSec": 2.4
+    }
+  }]
+}

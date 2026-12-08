@@ -1,0 +1,28 @@
+{
+  "id": "visual-lf-desk-drop-slow",
+  "selectedTargetId": "youtube_horizontal_16_9",
+  "fps": 30,
+  "resolution": { "width": 1920, "height": 1080 },
+  "assets": {
+    "ship": { "type": "image", "source": { "kind": "local", "path": "examples/projects/assets/placeholder.svg" } },
+    "armor": { "type": "image", "source": { "kind": "local", "path": "examples/projects/assets/placeholder.svg" } },
+    "guns": { "type": "image", "source": { "kind": "local", "path": "examples/projects/assets/placeholder.svg" } }
+  },
+  "script": [{
+    "id": "evidence",
+    "type": "desk_drop",
+    "duration": 16,
+    "style": "naval_archive",
+    "pacing": "slow",
+    "revealMode": "sequential",
+    "durationFit": "strict",
+    "accumulationMode": "accumulate",
+    "title": "Three Facts Changed the Design",
+    "voiceover": "The hull, armor scheme, and main battery explain why this ship mattered.",
+    "items": [
+      { "assetId": "ship", "label": "Hull" },
+      { "assetId": "armor", "label": "Armor" },
+      { "assetId": "guns", "label": "Main Battery" }
+    ]
+  }]
+}

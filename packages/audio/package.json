@@ -1,0 +1,26 @@
+{
+  "name": "@vedit/audio",
+  "version": "1.0.0",
+  "description": "Audio intelligence clients for the Vedit Engine.",
+  "type": "module",
+  "main": "./dist/analyzer-client.js",
+  "types": "./dist/analyzer-client.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/analyzer-client.d.ts",
+      "import": "./dist/analyzer-client.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "check": "tsc --noEmit -p tsconfig.json"
+  },
+  "dependencies": {
+    "@vedit/config": "file:../config",
+    "@vedit/contracts": "file:../contracts"
+  },
+  "devDependencies": {
+    "@types/node": "^25.6.0",
+    "typescript": "^6.0.3"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "name": "render-worker",
+  "version": "1.0.0",
+  "description": "BullMQ render worker for the Vedit Engine.",
+  "type": "module",
+  "main": "./dist/worker.js",
+  "types": "./dist/worker.d.ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "check": "tsc --noEmit -p tsconfig.json",
+    "producer": "tsx src/producer.ts",
+    "worker": "tsx src/worker.ts",
+    "render": "tsx src/producer.ts"
+  },
+  "dependencies": {
+    "@vedit/assets": "file:../../packages/assets",
+    "@vedit/compiler": "file:../../packages/compiler",
+    "@vedit/config": "file:../../packages/config",
+    "@vedit/contracts": "file:../../packages/contracts",
+    "bullmq": "^5.76.0",
+    "ioredis": "^5.10.1",
+    "render-core": "file:../render-core",
+    "uuid": "^14.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.6.0",
+    "@types/uuid": "^10.0.0",
+    "tsx": "^4.21.0",
+    "typescript": "^6.0.3"
+  }
+}

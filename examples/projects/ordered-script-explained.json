@@ -1,0 +1,158 @@
+{
+  "id": "ordered-script-explained",
+  "selectedTargetId": "youtube_horizontal_16_9",
+  "resolution": { "width": 1920, "height": 1080 },
+  "fps": 30,
+  "scriptDefaults": {
+    "style": "naval_archive",
+    "pacing": "normal",
+    "revealMode": "grouped",
+    "durationFit": "compress"
+  },
+  "assets": {
+    "hull": {
+      "type": "image",
+      "source": {
+        "kind": "local",
+        "path": "examples/projects/assets/placeholder.svg"
+      }
+    },
+    "armor": {
+      "type": "image",
+      "source": {
+        "kind": "local",
+        "path": "examples/projects/assets/placeholder.svg"
+      }
+    },
+    "guns": {
+      "type": "image",
+      "source": {
+        "kind": "local",
+        "path": "examples/projects/assets/placeholder.svg"
+      }
+    }
+  },
+  "script": [
+    {
+      "id": "opening",
+      "type": "chapter_card",
+      "duration": 4,
+      "voiceover": "Three design choices explain why this ship mattered.",
+      "choreography": { "outroSec": 0 },
+      "chapter": "CHAPTER 02",
+      "title": "Anatomy of a Capital Ship",
+      "subtitle": "Overview, focus, and return"
+    },
+    {
+      "id": "ship-anatomy",
+      "type": "explained_sequence",
+      "duration": 28,
+      "voiceover": "The hull, armor, and guns formed one connected design argument.",
+      "focusOrder": ["hull", "armor", "guns"],
+      "sequence": {
+        "title": "Three Systems, One Design",
+        "subtitle": "How protection, range, and firepower worked together",
+        "overviewLayout": "horizontal_strip",
+        "overviewItemStyle": "basic_card",
+        "overviewVisualShape": "square",
+        "overviewTitleDuringZoom": "fade_before_focus",
+        "focusDisplayMode": "badge_top_left",
+        "focusBadgeShape": "square",
+        "focusBadgeProgress": true,
+        "focusAnchorMode": "small_left",
+        "returnToOverviewBetweenItems": true,
+        "cameraArrivalHoldSec": 0.34,
+        "comparisonBridgeMode": "arrow",
+        "durations": {
+          "introSec": 2,
+          "overviewSec": 3,
+          "focusTransitionSec": 1,
+          "itemFocusSec": 4,
+          "returnSec": 0.5,
+          "slideSec": 1.25,
+          "finalOverviewSec": 2.5
+        },
+        "items": [
+          {
+            "id": "hull",
+            "number": 1,
+            "title": "Hull",
+            "summary": "The hull balanced endurance, speed, and the volume required by every other system.",
+            "overviewAssetId": "hull",
+            "beats": [
+              {
+                "id": "hull-reveal",
+                "type": "subject_reveal",
+                "assetId": "hull",
+                "label": "Operational range",
+                "region": "canvas_center",
+                "lifetime": "accumulate",
+                "timing": { "delaySec": 0.05, "enterSec": 0.2, "holdSec": 0.7, "exitSec": 0.1 }
+              },
+              {
+                "id": "hull-takeaway",
+                "type": "takeaway",
+                "text": "The platform determined what the ship could sustain.",
+                "lifetime": "temporary",
+                "timing": { "delaySec": 0.05, "enterSec": 0.2, "holdSec": 0.7, "exitSec": 0.1 }
+              }
+            ]
+          },
+          {
+            "id": "armor",
+            "number": 2,
+            "title": "Armor",
+            "summary": "Protection concentrated around the spaces that kept the ship fighting.",
+            "overviewAssetId": "armor",
+            "beats": [
+              {
+                "id": "armor-caption",
+                "type": "support_caption",
+                "text": "Protection followed priorities rather than covering every surface equally.",
+                "lifetime": "temporary",
+                "timing": { "delaySec": 0.05, "enterSec": 0.2, "holdSec": 1, "exitSec": 0.1 }
+              }
+            ]
+          },
+          {
+            "id": "guns",
+            "number": 3,
+            "title": "Main Guns",
+            "summary": "The battery converted the ship's size and protection into decisive reach.",
+            "overviewAssetId": "guns",
+            "beats": [
+              {
+                "id": "guns-example",
+                "type": "mini_example",
+                "assetId": "guns",
+                "label": "Concentrated firepower",
+                "lifetime": "accumulate",
+                "timing": { "delaySec": 0.05, "enterSec": 0.2, "holdSec": 0.8, "exitSec": 0.1 }
+              },
+              {
+                "id": "guns-takeaway",
+                "type": "takeaway",
+                "text": "Range turned the whole design into battlefield influence.",
+                "lifetime": "temporary",
+                "timing": { "delaySec": 0.05, "enterSec": 0.2, "holdSec": 0.7, "exitSec": 0.1 }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "closing",
+      "type": "quote_card",
+      "duration": 6,
+      "voiceover": "The ship mattered because its systems reinforced one another.",
+      "style": "minimal_psychology",
+      "pacing": "fast",
+      "choreography": { "introSec": 0, "outroSec": 0 },
+      "quote": "A capital ship is not one weapon. It is a system of choices.",
+      "attribution": "Vedit Archive",
+      "source": "Design analysis",
+      "quoteRevealMode": "fade"
+    }
+  ]
+}

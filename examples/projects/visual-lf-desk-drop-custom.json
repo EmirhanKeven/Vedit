@@ -1,0 +1,40 @@
+{
+  "id": "visual-lf-desk-drop-custom",
+  "selectedTargetId": "youtube_horizontal_16_9",
+  "fps": 30,
+  "resolution": { "width": 1920, "height": 1080 },
+  "assets": {
+    "one": { "type": "image", "source": { "kind": "local", "path": "examples/projects/assets/placeholder.svg" } },
+    "two": { "type": "image", "source": { "kind": "local", "path": "examples/projects/assets/placeholder.svg" } },
+    "three": { "type": "image", "source": { "kind": "local", "path": "examples/projects/assets/placeholder.svg" } }
+  },
+  "script": [{
+    "id": "custom-evidence",
+    "type": "desk_drop",
+    "duration": 18,
+    "style": "dark_lore",
+    "pacing": "custom",
+    "revealMode": "sequential",
+    "durationFit": "strict",
+    "accumulationMode": "replace",
+    "title": "The Archive Opens",
+    "choreography": {
+      "introSec": 0.8,
+      "headerDelaySec": 0.4,
+      "headerEnterSec": 0.7,
+      "itemEnterSec": 0.8,
+      "itemGapSec": 1.6,
+      "itemHoldSec": 1.1,
+      "settleSec": 0.4,
+      "finalHoldSec": 3.2,
+      "outroSec": 0.8,
+      "motionScale": 0.9,
+      "effectIntensity": 0.75
+    },
+    "items": [
+      { "assetId": "one", "label": "Record A", "enterMotion": "card_drop" },
+      { "assetId": "two", "label": "Record B", "delayAfterSec": 0.4 },
+      { "assetId": "three", "label": "Record C" }
+    ]
+  }]
+}

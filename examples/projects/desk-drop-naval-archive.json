@@ -1,0 +1,34 @@
+{
+  "id": "desk-drop-naval-archive",
+  "selectedTargetId": "youtube_horizontal_16_9",
+  "fps": 30,
+  "resolution": { "width": 1920, "height": 1080 },
+  "assets": {
+    "ship_photo": {
+      "type": "image",
+      "source": { "kind": "local", "path": "examples/projects/assets/placeholder.svg" }
+    },
+    "armor_scheme": {
+      "type": "image",
+      "source": { "kind": "local", "path": "examples/projects/assets/placeholder.svg" }
+    },
+    "main_guns": {
+      "type": "image",
+      "source": { "kind": "local", "path": "examples/projects/assets/placeholder.svg" }
+    }
+  },
+  "script": [
+    {
+      "id": "desk_specs",
+      "type": "desk_drop",
+      "voiceover": "To understand why this ship mattered, you need three facts.",
+      "duration": 8,
+      "style": "naval_archive",
+      "items": [
+        { "assetId": "ship_photo", "label": "Ship" },
+        { "assetId": "armor_scheme", "label": "Armor" },
+        { "assetId": "main_guns", "label": "Guns" }
+      ]
+    }
+  ]
+}

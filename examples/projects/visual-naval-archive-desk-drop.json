@@ -1,0 +1,32 @@
+{
+  "id": "visual-naval-archive-desk-drop",
+  "selectedTargetId": "youtube_horizontal_16_9",
+  "fps": 30,
+  "resolution": { "width": 1920, "height": 1080 },
+  "assets": {
+    "ship": { "type": "image", "source": { "kind": "local", "path": "examples/projects/assets/placeholder.svg" } },
+    "armor": { "type": "image", "source": { "kind": "local", "path": "examples/projects/assets/placeholder.svg" } },
+    "guns": { "type": "image", "source": { "kind": "local", "path": "examples/projects/assets/placeholder.svg" } },
+    "range": { "type": "image", "source": { "kind": "local", "path": "examples/projects/assets/placeholder.svg" } },
+    "speed": { "type": "image", "source": { "kind": "local", "path": "examples/projects/assets/placeholder.svg" } },
+    "crew": { "type": "image", "source": { "kind": "local", "path": "examples/projects/assets/placeholder.svg" } }
+  },
+  "script": [
+    {
+      "id": "desk",
+      "type": "desk_drop",
+      "duration": 7,
+      "style": "naval_archive",
+      "title": "Operational Profile",
+      "voiceover": "Six facts explain the engineering argument.",
+      "items": [
+        { "assetId": "ship", "label": "Hull" },
+        { "assetId": "armor", "label": "Armor" },
+        { "assetId": "guns", "label": "Guns" },
+        { "assetId": "range", "label": "Range" },
+        { "assetId": "speed", "label": "Speed" },
+        { "assetId": "crew", "label": "Crew" }
+      ]
+    }
+  ]
+}

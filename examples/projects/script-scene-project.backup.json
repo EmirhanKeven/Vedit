@@ -1,0 +1,70 @@
+{
+  "id": "script-scene-smoke-project",
+  "selectedTargetId": "youtube_horizontal_16_9",
+  "fps": 30,
+  "resolution": { "width": 1920, "height": 1080 },
+  "assets": {
+    "ship_photo": {
+      "type": "image",
+      "source": {
+        "kind": "local",
+        "path": "examples/projects/assets/placeholder.svg"
+      }
+    },
+    "armor_scheme": {
+      "type": "image",
+      "source": {
+        "kind": "local",
+        "path": "examples/projects/assets/placeholder.svg"
+      }
+    },
+    "main_guns": {
+      "type": "image",
+      "source": {
+        "kind": "local",
+        "path": "examples/projects/assets/placeholder.svg"
+      }
+    }
+  },
+  "script": [
+    {
+      "id": "chapter_intro",
+      "type": "chapter_card",
+      "voiceover": "The ship was more than a weapon. It was a warning.",
+      "duration": 4,
+      "style": "naval_archive",
+      "chapter": "CHAPTER 01",
+      "title": "A Floating Argument"
+    },
+    {
+      "id": "desk_specs",
+      "type": "desk_drop",
+      "voiceover": "To understand why this ship mattered, you need three facts.",
+      "duration": 8,
+      "style": "naval_archive",
+      "items": [
+        { "assetId": "ship_photo", "label": "Ship" },
+        { "assetId": "armor_scheme", "label": "Armor" },
+        { "assetId": "main_guns", "label": "Guns" }
+      ],
+      "mixins": [
+        { "type": "source_badge", "label": "Archive Brief" }
+      ],
+      "overrides": [
+        {
+          "phrase": "three facts",
+          "scene": { "type": "impact_text", "duration": 1.2 }
+        }
+      ]
+    },
+    {
+      "id": "closing_stat",
+      "type": "stat_bomb",
+      "voiceover": "Numbers turn legends back into engineering.",
+      "duration": 4,
+      "style": "naval_archive",
+      "stat": "3",
+      "label": "decisions changed everything"
+    }
+  ]
+}

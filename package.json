@@ -1,0 +1,24 @@
+{
+  "name": "vedit",
+  "private": true,
+  "workspaces": [
+    "packages/contracts",
+    "packages/config",
+    "packages/assets",
+    "packages/audio",
+    "packages/ffmpeg",
+    "packages/compiler",
+    "apps/render-core",
+    "apps/render-worker"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces --if-present",
+    "check": "npm run check --workspaces --if-present",
+    "test": "node scripts/verify-phase-5a1.mjs && node scripts/verify-phase-5b.mjs && node scripts/verify-phase-5b1-lf.mjs && node scripts/verify-phase-5b2-lf.mjs && node scripts/verify-phase-5c-ex1.mjs && node scripts/verify-phase-5c-ex2.mjs && node scripts/verify-phase-5c-ex4-5.mjs && node scripts/verify-ordered-script-foundation.mjs && node scripts/verify-ordered-script-explained.mjs && node scripts/verify-preview-workflow.mjs",
+    "visual": "node scripts/render-visual-fixture.mjs",
+    "visual:preview": "node scripts/render-visual-fixture.mjs",
+    "preview": "node scripts/open-latest-preview.mjs",
+    "infra:up": "docker compose up -d",
+    "infra:down": "docker compose down"
+  }
+}
